@@ -1,0 +1,10 @@
+CREATE TABLE alunos (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    cpf VARCHAR(14) NOT NULL UNIQUE,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    curso VARCHAR(100) NOT NULL,
+    data_nascimento DATE NOT NULL,
+    criado_em DATETIME NOT NULL,
+    atualizado_em DATETIME NOT NULL
+);
